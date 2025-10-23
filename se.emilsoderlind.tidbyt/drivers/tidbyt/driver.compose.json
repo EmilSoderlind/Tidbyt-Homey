@@ -1,0 +1,52 @@
+{
+  "name": {
+    "en": "Tidbyt"
+  },
+  "class": "other",
+  "capabilities": ["dim"],
+  "platforms": ["local"],
+  "connectivity": ["lan"],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "pair": [
+    {
+      "id": "login_credentials",
+      "template": "login_credentials",
+      "options": {
+        "logo": "logo.png",
+        "title": {
+          "en": "Your custom title"
+        },
+        "usernameLabel": {
+          "en": "Device ID"
+        },
+        "usernamePlaceholder": {
+          "en": "apple-fish-car-sun-123"
+        },
+        "passwordLabel": {
+          "en": "Key"
+        },
+        "passwordPlaceholder": {
+          "en": "sEcReT"
+        }
+      }
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      },
+      "options": {
+        "singular": true
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ]
+}

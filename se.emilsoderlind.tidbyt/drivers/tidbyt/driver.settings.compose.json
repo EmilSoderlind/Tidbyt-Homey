@@ -1,0 +1,167 @@
+[
+  {
+    "type": "group",
+    "label": { "en": "Line text" },
+    "children": [
+      {
+        "id": "text1",
+        "type": "text",
+        "label": { "en": "Line 1 Text" },
+        "value": "Homey +",
+        "hint": { "en": "Text to be shown on the first line" },
+        "highlight": true
+      },
+      {
+        "id": "text2",
+        "type": "text",
+        "label": { "en": "Line 2 Text" },
+        "value": "Tidbyt",
+        "hint": { "en": "Text to be shown on the second line" },
+        "highlight": true
+      },
+      {
+        "id": "text3",
+        "type": "text",
+        "label": { "en": "Line 3 Text" },
+        "value": "= AWESOME",
+        "hint": { "en": "Text to be shown on the third line" },
+        "highlight": true
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "label": { "en": "Font size for text lines" },
+    "children": [
+      {
+        "id": "font1",
+        "type": "dropdown",
+        "label": { "en": "Line 1 Size" },
+        "values": [
+          {
+            "id": "tb-8",
+            "label": { "en": "Normal" }
+          },
+          {
+            "id": "Dina_r400-6",
+            "label": { "en": "Big" }
+          },
+          {
+            "id": "6x13",
+            "label": { "en": "Huge" }
+          }
+        ],
+        "hint": { "en": "Size of the first line" },
+        "highlight": true
+      },
+      {
+        "id": "font2",
+        "type": "dropdown",
+        "label": { "en": "Line 2 Size" },
+        "values": [
+          {
+            "id": "tb-8",
+            "label": { "en": "Normal" }
+          },
+          {
+            "id": "Dina_r400-6",
+            "label": { "en": "Big" }
+          },
+          {
+            "id": "6x13",
+            "label": { "en": "Huge" }
+          }
+        ],
+        "hint": { "en": "Size of the secound line" },
+        "highlight": true
+      },
+      {
+        "id": "font3",
+        "type": "dropdown",
+        "label": { "en": "Line 3 Size" },
+        "values": [
+          {
+            "id": "tb-8",
+            "label": { "en": "Normal" }
+          },
+          {
+            "id": "Dina_r400-6",
+            "label": { "en": "Big" }
+          },
+          {
+            "id": "6x13",
+            "label": { "en": "Huge" }
+          }
+        ],
+        "hint": { "en": "Size of the third line" },
+        "highlight": true
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "label": { "en": "Color (hex-values) for text lines" },
+    "children": [
+      {
+        "id": "color1",
+        "type": "text",
+        "label": { "en": "Line 1 Color" },
+        "value": "#fff",
+        "hint": { "en": "Color of the first line" },
+        "highlight": true
+      },
+      {
+        "id": "color2",
+        "type": "text",
+        "label": { "en": "Line 2 Color" },
+        "value": "#fff",
+        "hint": { "en": "Color of the second line" },
+        "highlight": true
+      },
+      {
+        "id": "color3",
+        "type": "text",
+        "label": { "en": "Line 3 Color" },
+        "value": "#fff",
+        "hint": { "en": "Color of the third line" },
+        "highlight": true
+      }
+    ]
+  },
+  {
+    "id": "scroll",
+    "type": "dropdown",
+    "label": { "en": "Enable Scrolling" },
+    "values": [
+      {
+        "id": "true",
+        "label": { "en": "True" }
+      },
+      {
+        "id": "false",
+        "label": { "en": "False" }
+      }
+    ],
+    "value": "false",
+    "hint": { "en": "Enable or disable scrolling" },
+    "highlight": true
+  },
+  {
+    "id": "separator",
+    "type": "dropdown",
+    "label": { "en": "Enable Separator" },
+    "values": [
+      {
+        "id": "true",
+        "label": { "en": "True" }
+      },
+      {
+        "id": "false",
+        "label": { "en": "False" }
+      }
+    ],
+    "value": "false",
+    "hint": { "en": "Enable or disable separator" },
+    "highlight": true
+  }
+]

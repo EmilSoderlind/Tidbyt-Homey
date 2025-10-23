@@ -1,0 +1,7 @@
+{
+  "extends": ["athom/homey-app", "prettier"],
+  "rules": {
+    "lines-around-directive": ["error", { "before": "always", "after": "always" }],
+    "strict": ["off"]
+  }
+}

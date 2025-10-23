@@ -1,0 +1,24 @@
+{
+  "id": "se.emilsoderlind.tidbyt",
+  "version": "1.0.0",
+  "compatibility": ">=5.0.0",
+  "sdk": 3,
+  "platforms": ["local", "cloud"],
+  "name": {
+    "en": "Tidbyt Messages App"
+  },
+  "description": {
+    "en": "Display something cool on your Tidbyt device and update it in real-time!"
+  },
+  "category": ["tools"],
+  "permissions": ["homey:manager:api"],
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Emil Söderlind",
+    "email": "soderlindemil@gmail.com"
+  }
+}

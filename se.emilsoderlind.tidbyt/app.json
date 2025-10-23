@@ -1,0 +1,537 @@
+{
+  "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
+  "id": "se.emilsoderlind.tidbyt",
+  "version": "1.0.0",
+  "compatibility": ">=5.0.0",
+  "sdk": 3,
+  "platforms": [
+    "local",
+    "cloud"
+  ],
+  "name": {
+    "en": "Tidbyt Messages App"
+  },
+  "description": {
+    "en": "Display something cool on your Tidbyt device and update it in real-time!"
+  },
+  "category": [
+    "tools"
+  ],
+  "permissions": [
+    "homey:manager:api"
+  ],
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Emil Söderlind",
+    "email": "soderlindemil@gmail.com"
+  },
+  "flow": {
+    "actions": [
+      {
+        "title": {
+          "en": "This will do something exciting"
+        },
+        "hint": {
+          "en": "Yeyeye!"
+        },
+        "args": [
+          {
+            "type": "text",
+            "name": "vaaalueee",
+            "placeholder": {
+              "en": "VÄRDET-HÄR"
+            }
+          }
+        ],
+        "id": "this-will-do-something-exciting"
+      },
+      {
+        "id": "update-setting",
+        "title": {
+          "en": "Update"
+        },
+        "titleFormatted": {
+          "en": "Update [[settingId]] with value [[valueToSet]]"
+        },
+        "hint": {
+          "en": "Use this flow if you want to update any text setting (Line text, color hex value etc)"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=tidbyt"
+          },
+          {
+            "type": "dropdown",
+            "name": "settingId",
+            "values": [
+              {
+                "id": "text1",
+                "label": {
+                  "en": "Line 1 Text"
+                }
+              },
+              {
+                "id": "text2",
+                "label": {
+                  "en": "Line 2 Text"
+                }
+              },
+              {
+                "id": "text3",
+                "label": {
+                  "en": "Line 3 Text"
+                }
+              },
+              {
+                "id": "color1",
+                "label": {
+                  "en": "Line 1 Color (hex-value)"
+                }
+              },
+              {
+                "id": "color2",
+                "label": {
+                  "en": "Line 2 Color (hex-value)"
+                }
+              },
+              {
+                "id": "color3",
+                "label": {
+                  "en": "Line 3 Color (hex-value)"
+                }
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "name": "valueToSet",
+            "placeholder": {
+              "en": "value"
+            }
+          }
+        ]
+      },
+      {
+        "id": "update-color",
+        "title": {
+          "en": "Update color"
+        },
+        "titleFormatted": {
+          "en": "Update [[settingId]] with color [[colorToSet]]"
+        },
+        "hint": {
+          "en": "Use this flow if you want to update the color of any line"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=tidbyt"
+          },
+          {
+            "type": "dropdown",
+            "name": "settingId",
+            "values": [
+              {
+                "id": "color1",
+                "label": {
+                  "en": "Line 1"
+                }
+              },
+              {
+                "id": "color2",
+                "label": {
+                  "en": "Line 2"
+                }
+              },
+              {
+                "id": "color3",
+                "label": {
+                  "en": "Line 3"
+                }
+              }
+            ]
+          },
+          {
+            "type": "color",
+            "name": "colorToSet"
+          }
+        ]
+      },
+      {
+        "id": "update-line-size",
+        "title": {
+          "en": "Update line size"
+        },
+        "hint": {
+          "en": "Use this flow to update the size of a text line"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=tidbyt"
+          },
+          {
+            "type": "dropdown",
+            "name": "settingId",
+            "values": [
+              {
+                "id": "font1",
+                "label": {
+                  "en": "Line 1"
+                }
+              },
+              {
+                "id": "font2",
+                "label": {
+                  "en": "Line 2"
+                }
+              },
+              {
+                "id": "font3",
+                "label": {
+                  "en": "Line 3"
+                }
+              }
+            ]
+          },
+          {
+            "type": "dropdown",
+            "name": "lineSizeToSet",
+            "values": [
+              {
+                "id": "tb-8",
+                "label": {
+                  "en": "Normal"
+                }
+              },
+              {
+                "id": "Dina_r400-6",
+                "label": {
+                  "en": "Big"
+                }
+              },
+              {
+                "id": "6x13",
+                "label": {
+                  "en": "Huge"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "drivers": [
+    {
+      "name": {
+        "en": "Tidbyt"
+      },
+      "class": "other",
+      "capabilities": [
+        "dim"
+      ],
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "lan"
+      ],
+      "images": {
+        "small": "/drivers/tidbyt/assets/images/small.png",
+        "large": "/drivers/tidbyt/assets/images/large.png",
+        "xlarge": "/drivers/tidbyt/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "login_credentials",
+          "template": "login_credentials",
+          "options": {
+            "logo": "logo.png",
+            "title": {
+              "en": "Your custom title"
+            },
+            "usernameLabel": {
+              "en": "Device ID"
+            },
+            "usernamePlaceholder": {
+              "en": "apple-fish-car-sun-123"
+            },
+            "passwordLabel": {
+              "en": "Key"
+            },
+            "passwordPlaceholder": {
+              "en": "sEcReT"
+            }
+          }
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          },
+          "options": {
+            "singular": true
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "id": "tidbyt",
+      "settings": [
+        {
+          "type": "group",
+          "label": {
+            "en": "Line text"
+          },
+          "children": [
+            {
+              "id": "text1",
+              "type": "text",
+              "label": {
+                "en": "Line 1 Text"
+              },
+              "value": "Homey +",
+              "hint": {
+                "en": "Text to be shown on the first line"
+              },
+              "highlight": true
+            },
+            {
+              "id": "text2",
+              "type": "text",
+              "label": {
+                "en": "Line 2 Text"
+              },
+              "value": "Tidbyt",
+              "hint": {
+                "en": "Text to be shown on the second line"
+              },
+              "highlight": true
+            },
+            {
+              "id": "text3",
+              "type": "text",
+              "label": {
+                "en": "Line 3 Text"
+              },
+              "value": "= AWESOME",
+              "hint": {
+                "en": "Text to be shown on the third line"
+              },
+              "highlight": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Font size for text lines"
+          },
+          "children": [
+            {
+              "id": "font1",
+              "type": "dropdown",
+              "label": {
+                "en": "Line 1 Size"
+              },
+              "values": [
+                {
+                  "id": "tb-8",
+                  "label": {
+                    "en": "Normal"
+                  }
+                },
+                {
+                  "id": "Dina_r400-6",
+                  "label": {
+                    "en": "Big"
+                  }
+                },
+                {
+                  "id": "6x13",
+                  "label": {
+                    "en": "Huge"
+                  }
+                }
+              ],
+              "hint": {
+                "en": "Size of the first line"
+              },
+              "highlight": true
+            },
+            {
+              "id": "font2",
+              "type": "dropdown",
+              "label": {
+                "en": "Line 2 Size"
+              },
+              "values": [
+                {
+                  "id": "tb-8",
+                  "label": {
+                    "en": "Normal"
+                  }
+                },
+                {
+                  "id": "Dina_r400-6",
+                  "label": {
+                    "en": "Big"
+                  }
+                },
+                {
+                  "id": "6x13",
+                  "label": {
+                    "en": "Huge"
+                  }
+                }
+              ],
+              "hint": {
+                "en": "Size of the secound line"
+              },
+              "highlight": true
+            },
+            {
+              "id": "font3",
+              "type": "dropdown",
+              "label": {
+                "en": "Line 3 Size"
+              },
+              "values": [
+                {
+                  "id": "tb-8",
+                  "label": {
+                    "en": "Normal"
+                  }
+                },
+                {
+                  "id": "Dina_r400-6",
+                  "label": {
+                    "en": "Big"
+                  }
+                },
+                {
+                  "id": "6x13",
+                  "label": {
+                    "en": "Huge"
+                  }
+                }
+              ],
+              "hint": {
+                "en": "Size of the third line"
+              },
+              "highlight": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Color (hex-values) for text lines"
+          },
+          "children": [
+            {
+              "id": "color1",
+              "type": "text",
+              "label": {
+                "en": "Line 1 Color"
+              },
+              "value": "#fff",
+              "hint": {
+                "en": "Color of the first line"
+              },
+              "highlight": true
+            },
+            {
+              "id": "color2",
+              "type": "text",
+              "label": {
+                "en": "Line 2 Color"
+              },
+              "value": "#fff",
+              "hint": {
+                "en": "Color of the second line"
+              },
+              "highlight": true
+            },
+            {
+              "id": "color3",
+              "type": "text",
+              "label": {
+                "en": "Line 3 Color"
+              },
+              "value": "#fff",
+              "hint": {
+                "en": "Color of the third line"
+              },
+              "highlight": true
+            }
+          ]
+        },
+        {
+          "id": "scroll",
+          "type": "dropdown",
+          "label": {
+            "en": "Enable Scrolling"
+          },
+          "values": [
+            {
+              "id": "true",
+              "label": {
+                "en": "True"
+              }
+            },
+            {
+              "id": "false",
+              "label": {
+                "en": "False"
+              }
+            }
+          ],
+          "value": "false",
+          "hint": {
+            "en": "Enable or disable scrolling"
+          },
+          "highlight": true
+        },
+        {
+          "id": "separator",
+          "type": "dropdown",
+          "label": {
+            "en": "Enable Separator"
+          },
+          "values": [
+            {
+              "id": "true",
+              "label": {
+                "en": "True"
+              }
+            },
+            {
+              "id": "false",
+              "label": {
+                "en": "False"
+              }
+            }
+          ],
+          "value": "false",
+          "hint": {
+            "en": "Enable or disable separator"
+          },
+          "highlight": true
+        }
+      ]
+    }
+  ]
+}

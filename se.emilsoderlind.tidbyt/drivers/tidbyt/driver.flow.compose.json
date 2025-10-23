@@ -1,0 +1,162 @@
+{
+  "actions": [
+    {
+      "id": "update-setting",
+      "title": {
+        "en": "Update"
+      },
+      "titleFormatted": {
+        "en": "Update [[settingId]] with value [[valueToSet]]"
+      },
+      "hint": {
+        "en": "Use this flow if you want to update any text setting (Line text, color hex value etc)"
+      },
+      "args": [
+        {
+          "type": "dropdown",
+          "name": "settingId",
+          "values": [
+            {
+              "id": "text1",
+              "label": {
+                "en": "Line 1 Text"
+              }
+            },
+            {
+              "id": "text2",
+              "label": {
+                "en": "Line 2 Text"
+              }
+            },
+            {
+              "id": "text3",
+              "label": {
+                "en": "Line 3 Text"
+              }
+            },
+            {
+              "id": "color1",
+              "label": {
+                "en": "Line 1 Color (hex-value)"
+              }
+            },
+            {
+              "id": "color2",
+              "label": {
+                "en": "Line 2 Color (hex-value)"
+              }
+            },
+            {
+              "id": "color3",
+              "label": {
+                "en": "Line 3 Color (hex-value)"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "name": "valueToSet",
+          "placeholder": {
+            "en": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "update-color",
+      "title": {
+        "en": "Update color"
+      },
+      "titleFormatted": {
+        "en": "Update [[settingId]] with color [[colorToSet]]"
+      },
+      "hint": {
+        "en": "Use this flow if you want to update the color of any line"
+      },
+      "args": [
+        {
+          "type": "dropdown",
+          "name": "settingId",
+          "values": [
+            {
+              "id": "color1",
+              "label": {
+                "en": "Line 1"
+              }
+            },
+            {
+              "id": "color2",
+              "label": {
+                "en": "Line 2"
+              }
+            },
+            {
+              "id": "color3",
+              "label": {
+                "en": "Line 3"
+              }
+            }
+          ]
+        },
+        {
+          "type": "color",
+          "name": "colorToSet"
+        }
+      ]
+    },
+    {
+      "id": "update-line-size",
+      "title": {
+        "en": "Update line size"
+      },
+      "hint": {
+        "en": "Use this flow to update the size of a text line"
+      },
+      "args": [
+        {
+          "type": "dropdown",
+          "name": "settingId",
+          "values": [
+            {
+              "id": "font1",
+              "label": {
+                "en": "Line 1"
+              }
+            },
+            {
+              "id": "font2",
+              "label": {
+                "en": "Line 2"
+              }
+            },
+            {
+              "id": "font3",
+              "label": {
+                "en": "Line 3"
+              }
+            }
+          ]
+        },
+        {
+          "type": "dropdown",
+          "name": "lineSizeToSet",
+          "values": [
+            {
+              "id": "tb-8",
+              "label": { "en": "Normal" }
+            },
+            {
+              "id": "Dina_r400-6",
+              "label": { "en": "Big" }
+            },
+            {
+              "id": "6x13",
+              "label": { "en": "Huge" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

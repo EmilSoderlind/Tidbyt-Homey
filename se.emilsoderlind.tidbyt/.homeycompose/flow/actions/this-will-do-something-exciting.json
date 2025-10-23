@@ -1,0 +1,17 @@
+{
+  "title": {
+    "en": "This will do something exciting"
+  },
+  "hint": {
+    "en": "Yeyeye!"
+  },
+  "args": [
+    {
+      "type": "text",
+      "name": "vaaalueee",
+      "placeholder": {
+        "en": "VÄRDET-HÄR"
+      }
+    }
+  ]
+}
